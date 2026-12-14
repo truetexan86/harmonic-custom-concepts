@@ -691,11 +691,36 @@ section { padding: 96px 20px; scroll-margin-top: 84px; }
 .social svg { width: 19px; height: 19px; }
 .footer-copy { color: var(--muted); font-size: .88rem; margin: 0; }
 
+/* ---------- CLAER ---------- */
+.claer-grid {
+  max-width: var(--max-width); margin: 0 auto;
+  display: grid; grid-template-columns: 1.05fr .95fr; gap: 36px;
+  align-items: center;
+}
+.claer-logo-wrap { overflow: hidden; padding: 0; }
+.claer-logo { display: block; width: 100%; height: auto; max-width: 100%; }
+.claer-copy { min-width: 0; }
+.claer-copy p { color: var(--muted); font-size: 1.02rem; }
+.claer-lead { color: var(--text) !important; font-size: 1.12rem !important; }
+.claer-points { margin: 22px 0; padding: 0; list-style: none; }
+.claer-points li {
+  color: var(--text); padding: 12px 0 12px 26px; position: relative;
+  border-bottom: 1px solid rgba(255,255,255,.08);
+}
+.claer-points li::before {
+  content: ""; position: absolute; left: 2px; top: 50%;
+  width: 9px; height: 9px; border-radius: 50%;
+  transform: translateY(-50%);
+  background: var(--cyan); box-shadow: 0 0 12px rgba(34,211,238,.8);
+}
+.claer-sign { font-size: .98rem !important; }
+
 /* ---------- 15. Responsive ---------- */
 /* Tablet and below */
 @media (max-width: 1024px) {
   .pillar-grid { grid-template-columns: repeat(2, 1fr); }
   .services-grid { grid-template-columns: repeat(2, 1fr); }
+  .claer-grid { grid-template-columns: 1fr; }
   .about-grid { grid-template-columns: 1fr; gap: 40px; }
   .about-photo { max-width: 420px; margin: 0 auto; width: 100%; }
   .contact-grid { grid-template-columns: 1fr; gap: 36px; }
@@ -726,6 +751,7 @@ section { padding: 96px 20px; scroll-margin-top: 84px; }
   .pillar-grid { grid-template-columns: 1fr; }
   .services-grid { grid-template-columns: 1fr; }
   .projects-grid { grid-template-columns: 1fr; }
+  .claer-grid { grid-template-columns: 1fr; gap: 26px; }
   .process-steps { grid-template-columns: 1fr; }
   .stats { grid-template-columns: 1fr; }
   .cta { padding: 88px 16px 80px; }
