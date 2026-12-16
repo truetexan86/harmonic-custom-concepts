@@ -499,10 +499,11 @@ section { padding: 96px 20px; scroll-margin-top: 84px; }
   background-clip: padding-box, border-box;
   box-shadow: 0 0 40px rgba(123,63,228,.25);
 }
-.photo-frame svg { width: 84px; height: 84px; opacity: .7; }
-.photo-frame span {
-  font-family: var(--font-display);
-  font-size: .75rem; letter-spacing: .28em; text-transform: uppercase;
+.photo-frame img {
+  width: 100%; height: 100%;
+  object-fit: cover; object-position: center top;
+  border-radius: inherit;
+  display: block;
 }
 .about-copy p { color: var(--muted); font-size: 1.08rem; }
 .stats {
