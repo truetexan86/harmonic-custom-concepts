@@ -1,0 +1,92 @@
+{
+  "redirects": [
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "demo.harmoniccustomconcepts.com"
+        }
+      ],
+      "destination": "https://claer-5-0-demo.vercel.app/demo",
+      "permanent": false
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "claer.harmoniccustomconcepts.com"
+        }
+      ],
+      "destination": "https://www.harmoniccustomconcepts.com/#claer",
+      "permanent": false
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "trust.harmoniccustomconcepts.com"
+        }
+      ],
+      "destination": "https://www.harmoniccustomconcepts.com/trust/",
+      "permanent": false
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "status.harmoniccustomconcepts.com"
+        }
+      ],
+      "destination": "https://www.harmoniccustomconcepts.com/status/",
+      "permanent": false
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "press.harmoniccustomconcepts.com"
+        }
+      ],
+      "destination": "https://www.harmoniccustomconcepts.com/press/",
+      "permanent": false
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "trust.harmoniccustomconcepts.com"
+        }
+      ],
+      "destination": "https://www.harmoniccustomconcepts.com/trust/",
+      "permanent": false
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "status.harmoniccustomconcepts.com"
+        }
+      ],
+      "destination": "https://www.harmoniccustomconcepts.com/status/",
+      "permanent": false
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "press.harmoniccustomconcepts.com"
+        }
+      ],
+      "destination": "https://www.harmoniccustomconcepts.com/press/",
+      "permanent": false
+    }
+  ]
+}
