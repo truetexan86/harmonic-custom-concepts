@@ -15,9 +15,8 @@
       into view. (EDIT the numbers in index.html, data-target.)
    8. Process line: draws the glowing circuit line on scroll.
    9. Project card tilt on hover (pointer devices only).
-   10. Contact form: validates, shows inline errors, and a
-       success message. No backend is wired yet; see the note
-       in index.html next to the form.
+   10. Contact form: validates, then opens the visitor email
+       application addressed to Harmonic Custom Concepts.
    11. Footer year: keeps the copyright year current.
    ============================================================ */
 (function () {
@@ -232,11 +231,15 @@
         if (firstBad) firstBad.focus();
         return;
       }
-      // No backend wired yet: show the success state and clear the form.
-      // Wire this to a mail service (Formspree, server endpoint) to send for real.
+      var orgEl = document.getElementById("field-org");
+      var subject = "CLAER " + fields.type.input.value + " inquiry";
+      var body = "Name: " + fields.name.input.value.trim() + "\n" +
+        "Work email: " + fields.email.input.value.trim() + "\n" +
+        "Organization: " + (orgEl ? orgEl.value.trim() : "") + "\n\n" +
+        fields.message.input.value.trim();
+      window.location.href = "mailto:michaelspencer.ceo@harmoniccustomconcepts.com?subject=" + encodeURIComponent(subject) +
+        "&body=" + encodeURIComponent(body);
       if (success) success.hidden = false;
-      form.reset();
-      if (success) success.focus();
     });
   }
 
